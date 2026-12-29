@@ -1,0 +1,248 @@
+{
+  "abi_version": "0x020100",
+  "compiler": "gcc (Debian 12.2.0-14+deb12u1) 12.2.0",
+  "tiers": {
+    "pro": {
+      "static_archive": {
+        "path": "lib/pro/libcs_path_pro.a",
+        "bytes": 167370,
+        "sha256": "66b23e97dad42c603cab1006dc9b32c63aa560ac53546faddb1d0a3593d25be7"
+      },
+      "shared_library": {
+        "path": "lib/pro/libcs_path_pro.so",
+        "bytes": 131088,
+        "sha256": "f804ffd17477af8efae3ee792e999733bc236c4e77b7dbeef5f40f0129bbaa54"
+      },
+      "text_bytes": 109995,
+      "data_bytes": 0,
+      "bss_bytes": 0,
+      "max_stack_world_b": 480,
+      "max_stack_world_fn": "cs_nav_world_bvh.c:cs_path_world_nearest_static",
+      "max_stack_core_b": 640,
+      "max_stack_core_fn": "cs_swarm_v2_guard.c:cs_swarm_apply_guard",
+      "exported_symbol_count": 24,
+      "exported_symbols": [
+        "cs_gpath_build_goal_field@@CS_PATH_2.1",
+        "cs_gpath_build_graph@@CS_PATH_2.1",
+        "cs_gpath_default_config@@CS_PATH_2.1",
+        "cs_gpath_get_diagnostics@@CS_PATH_2.1",
+        "cs_gpath_init@@CS_PATH_2.1",
+        "cs_gpath_plan_agent@@CS_PATH_2.1",
+        "cs_gpath_reset@@CS_PATH_2.1",
+        "cs_gpath_workspace_size@@CS_PATH_2.1",
+        "cs_path_field_default_config@@CS_PATH_2.1",
+        "cs_path_get_abi_version@@CS_PATH_2.1",
+        "cs_path_world_default_config@@CS_PATH_2.1",
+        "cs_path_world_get_diagnostics@@CS_PATH_2.1",
+        "cs_path_world_get_rev@@CS_PATH_2.1",
+        "cs_path_world_init@@CS_PATH_2.1",
+        "cs_path_world_set_field@@CS_PATH_2.1",
+        "cs_path_world_set_geometry@@CS_PATH_2.1",
+        "cs_path_world_workspace_size@@CS_PATH_2.1",
+        "cs_swarm_v2_default_agent@@CS_PATH_2.1",
+        "cs_swarm_v2_default_config@@CS_PATH_2.1",
+        "cs_swarm_v2_get_diagnostics@@CS_PATH_2.1",
+        "cs_swarm_v2_init@@CS_PATH_2.1",
+        "cs_swarm_v2_reset@@CS_PATH_2.1",
+        "cs_swarm_v2_step@@CS_PATH_2.1",
+        "cs_swarm_v2_workspace_size@@CS_PATH_2.1"
+      ],
+      "forbidden_io_symbols": [],
+      "forbidden_heap_cpp_symbols": [],
+      "gnu_relro": true,
+      "bind_now": true,
+      "libstdc_dependency": false,
+      "needed_libs": [
+        "libm.so.6",
+        "libc.so.6"
+      ],
+      "rss_smoke": {
+        "tier": "Pro",
+        "max_agents": 2000,
+        "arena_world_b": 69056,
+        "arena_gpath_b": 631360,
+        "arena_swarm_b": 481792,
+        "arena_total_b": 1182208,
+        "agents_array_b": 464000,
+        "vm_hwm_kb": 6364,
+        "vm_rss_kb": 6364,
+        "ru_maxrss_kb": 362132,
+        "heap_calls": 0
+      },
+      "so_dynamic_smoke_pass": true,
+      "object_sizes": {
+        "cs_nav_world_bvh.o": {
+          "text": 10934,
+          "data": 0,
+          "bss": 0
+        },
+        "cs_nav_world_field.o": {
+          "text": 5191,
+          "data": 0,
+          "bss": 0
+        },
+        "cs_gpath_cost.o": {
+          "text": 4149,
+          "data": 0,
+          "bss": 0
+        },
+        "cs_gpath_graph.o": {
+          "text": 9565,
+          "data": 0,
+          "bss": 0
+        },
+        "cs_gpath_search.o": {
+          "text": 11034,
+          "data": 0,
+          "bss": 0
+        },
+        "cs_gpath_smooth.o": {
+          "text": 7515,
+          "data": 0,
+          "bss": 0
+        },
+        "cs_swarm_v2_hash.o": {
+          "text": 21177,
+          "data": 0,
+          "bss": 0
+        },
+        "cs_swarm_v2_steer.o": {
+          "text": 17274,
+          "data": 0,
+          "bss": 0
+        },
+        "cs_swarm_v2_guard.o": {
+          "text": 18427,
+          "data": 0,
+          "bss": 0
+        },
+        "cs_swarm_v2_step.o": {
+          "text": 4729,
+          "data": 0,
+          "bss": 0
+        }
+      }
+    },
+    "lite": {
+      "static_archive": {
+        "path": "lib/lite/libcs_path_lite.a",
+        "bytes": 167370,
+        "sha256": "9a0dedb85dea354f2e53fcbf7c475c9c37e6a49a2ffb740bf5178f11cac4b4d1"
+      },
+      "shared_library": {
+        "path": "lib/lite/libcs_path_lite.so",
+        "bytes": 131088,
+        "sha256": "e178851d70bb3de32fec474575abdfbe807aa650cc228431f208b58d143dc905"
+      },
+      "text_bytes": 109995,
+      "data_bytes": 0,
+      "bss_bytes": 0,
+      "max_stack_world_b": 480,
+      "max_stack_world_fn": "cs_nav_world_bvh.c:cs_path_world_nearest_static",
+      "max_stack_core_b": 640,
+      "max_stack_core_fn": "cs_swarm_v2_guard.c:cs_swarm_apply_guard",
+      "exported_symbol_count": 24,
+      "exported_symbols": [
+        "cs_gpath_build_goal_field@@CS_PATH_2.1",
+        "cs_gpath_build_graph@@CS_PATH_2.1",
+        "cs_gpath_default_config@@CS_PATH_2.1",
+        "cs_gpath_get_diagnostics@@CS_PATH_2.1",
+        "cs_gpath_init@@CS_PATH_2.1",
+        "cs_gpath_plan_agent@@CS_PATH_2.1",
+        "cs_gpath_reset@@CS_PATH_2.1",
+        "cs_gpath_workspace_size@@CS_PATH_2.1",
+        "cs_path_field_default_config@@CS_PATH_2.1",
+        "cs_path_get_abi_version@@CS_PATH_2.1",
+        "cs_path_world_default_config@@CS_PATH_2.1",
+        "cs_path_world_get_diagnostics@@CS_PATH_2.1",
+        "cs_path_world_get_rev@@CS_PATH_2.1",
+        "cs_path_world_init@@CS_PATH_2.1",
+        "cs_path_world_set_field@@CS_PATH_2.1",
+        "cs_path_world_set_geometry@@CS_PATH_2.1",
+        "cs_path_world_workspace_size@@CS_PATH_2.1",
+        "cs_swarm_v2_default_agent@@CS_PATH_2.1",
+        "cs_swarm_v2_default_config@@CS_PATH_2.1",
+        "cs_swarm_v2_get_diagnostics@@CS_PATH_2.1",
+        "cs_swarm_v2_init@@CS_PATH_2.1",
+        "cs_swarm_v2_reset@@CS_PATH_2.1",
+        "cs_swarm_v2_step@@CS_PATH_2.1",
+        "cs_swarm_v2_workspace_size@@CS_PATH_2.1"
+      ],
+      "forbidden_io_symbols": [],
+      "forbidden_heap_cpp_symbols": [],
+      "gnu_relro": true,
+      "bind_now": true,
+      "libstdc_dependency": false,
+      "needed_libs": [
+        "libm.so.6",
+        "libc.so.6"
+      ],
+      "rss_smoke": {
+        "tier": "Lite",
+        "max_agents": 128,
+        "arena_world_b": 19904,
+        "arena_gpath_b": 141888,
+        "arena_swarm_b": 31744,
+        "arena_total_b": 193536,
+        "agents_array_b": 29696,
+        "vm_hwm_kb": 4124,
+        "vm_rss_kb": 4124,
+        "ru_maxrss_kb": 362132,
+        "heap_calls": 0
+      },
+      "so_dynamic_smoke_pass": true,
+      "object_sizes": {
+        "cs_nav_world_bvh.o": {
+          "text": 10934,
+          "data": 0,
+          "bss": 0
+        },
+        "cs_nav_world_field.o": {
+          "text": 5191,
+          "data": 0,
+          "bss": 0
+        },
+        "cs_gpath_cost.o": {
+          "text": 4149,
+          "data": 0,
+          "bss": 0
+        },
+        "cs_gpath_graph.o": {
+          "text": 9565,
+          "data": 0,
+          "bss": 0
+        },
+        "cs_gpath_search.o": {
+          "text": 11034,
+          "data": 0,
+          "bss": 0
+        },
+        "cs_gpath_smooth.o": {
+          "text": 7515,
+          "data": 0,
+          "bss": 0
+        },
+        "cs_swarm_v2_hash.o": {
+          "text": 21177,
+          "data": 0,
+          "bss": 0
+        },
+        "cs_swarm_v2_steer.o": {
+          "text": 17274,
+          "data": 0,
+          "bss": 0
+        },
+        "cs_swarm_v2_guard.o": {
+          "text": 18427,
+          "data": 0,
+          "bss": 0
+        },
+        "cs_swarm_v2_step.o": {
+          "text": 4729,
+          "data": 0,
+          "bss": 0
+        }
+      }
+    }
+  }
+}

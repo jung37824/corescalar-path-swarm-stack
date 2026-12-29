@@ -1,0 +1,37 @@
+{
+  "abi_version": "0x020100",
+  "measurement_method": "Pure C99 isolated binary (/proc/self/status VmHWM & getrusage RUSAGE_SELF), excluding Python/interpreter overhead",
+  "examples_verified": {
+    "ex01_amr_warehouse_2d": "[EX01] 2D AMR Warehouse (N=16, MANY_TO_ONE_FLOW, K=4/tick): reached=16/16 in 770 ticks, map_rebuild=0.115ms, replans=17 (max_per_tick=4<=4), max_tick=100.7us, 10x_pen=0",
+    "ex02_drone_eskf_bridge": "[EX02] 3D Drone ESKF+AddOn+age_ms Bridge: reached=1 in 179 ticks, P00 nom=0.091 -> coast_jam=0.688, stale_nav_blk=20, exp_obs_blk=180, 10x_pen=0",
+    "ex03_moving_target_v21": "[EX03] Moving-Target Escort & Fixed-Wing: Escort4_err=0.009m (pen=0) | FW4 min_vair=15.00m/s (>=15), max_beta=0.000deg (<1), lead_err=1.07m, stall=0, pen=0"
+  },
+  "rss_audit": {
+    "pro": {
+      "tier": "Pro",
+      "max_agents": 2000,
+      "arena_world_b": 69056,
+      "arena_gpath_b": 631360,
+      "arena_swarm_b": 481792,
+      "arena_total_b": 1182208,
+      "agents_array_b": 464000,
+      "vm_hwm_kb": 5780,
+      "vm_rss_kb": 5780,
+      "ru_maxrss_kb": 352808,
+      "heap_calls": 0
+    },
+    "lite": {
+      "tier": "Lite",
+      "max_agents": 128,
+      "arena_world_b": 19904,
+      "arena_gpath_b": 141888,
+      "arena_swarm_b": 31744,
+      "arena_total_b": 193536,
+      "agents_array_b": 29696,
+      "vm_hwm_kb": 5572,
+      "vm_rss_kb": 5572,
+      "ru_maxrss_kb": 352808,
+      "heap_calls": 0
+    }
+  }
+}

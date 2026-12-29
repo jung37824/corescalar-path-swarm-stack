@@ -1,0 +1,26 @@
+{
+  "abi_version": "0x020100",
+  "tier": "Lite",
+  "passed_count": 14,
+  "total_cases": 14,
+  "total_penetrations_10x": 0,
+  "v2_runtime_heap_calls": 0,
+  "nan_inf_count": 0,
+  "sram_bytes": {"world": 19904, "gpath": 141888, "swarm": 31744},
+  "cases": {
+    "SIL-01": {"pass": true, "doorway40_time_s": 71.75, "mean_turn_deg": 1.56},
+    "SIL-02": {"pass": true, "ring64_time_s": 63.90, "mean_turn_deg": 1.42, "hyst_flips": 0},
+    "SIL-03": {"pass": true, "flow_query_us": 9.48, "warehouse_reached": 32},
+    "SIL-04": {"pass": true, "spurious_replans": 0, "utrap_reached": 4, "maze_reached": 8},
+    "SIL-05": {"pass": true, "alt_node_red_pct": 79.63, "fermat_time_gain_pct": 27.74, "omega_lt_drift_red_pct": 100.00},
+    "SIL-06": {"pass": true, "scale_n": 128, "hz_2d": 20888.5, "p99_2d_us": 76.8, "max_2d_us": 76.8, "hz_3d": 10439.5, "p50_3d_us": 80.2, "p95_3d_us": 125.4, "p99_3d_us": 1054.1, "max_3d_us": 1054.1, "fast_path_3d_pct": 100.0},
+    "SIL-07": {"pass": true, "carrier_m4_time_s": 11.45, "carrier_m1_time_s": 11.60},
+    "SIL-08": {"pass": true, "min_vair_mps": 15.00, "max_sideslip_deg": 0.000},
+    "SIL-09": {"pass": true, "r_eff_peak_m": 6.06, "r_eff_rec_m": 1.28},
+    "SIL-10": {"pass": true, "graph_rebuild_ms": 0.038, "reroute_ticks": 359, "max_spike_turn_deg": 0.000},
+    "SIL-11": {"pass": true},
+    "SIL-12": {"pass": true},
+    "SIL-13": {"pass": true, "err_2d_m": 0.127, "err_3d_hermite_m": 0.160, "err_escort5_m": 0.118, "occ_ticks": 34, "max_occ_turn_deg": 5.55},
+    "SIL-14": {"pass": true, "false_rej_pct": 0.0, "spike_rej_pct": 100.0, "exp_disc_pct": 100.0, "lpf_rate_diff": 1.87e-16, "replan_20hz_s": 0.85, "replan_50hz_s": 0.86, "replan_100hz_s": 0.85}
+  }
+}
